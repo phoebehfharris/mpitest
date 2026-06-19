@@ -1,0 +1,11 @@
+#!/bin/sh
+
+#SBATCH --job-name=mpitest
+#SBATCH --output=mpitest.out
+#SBATCH --time=00:00:20
+
+#SBATCH --nodes=5
+#SBATCH --ntasks-per-node=2
+#SBATCH --cpu-per-task=3
+
+srun ./main
